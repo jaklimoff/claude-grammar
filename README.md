@@ -296,6 +296,10 @@ bun docs/measure-cost.ts ...   # measure a check's tokens for the cost table (us
 docs/render-cost.sh brand      # render the cost card PNGs; they live on the media branch
 ```
 
+## Related
+
+- [Claude Code hooks: events, exit code 2, and common errors](https://jack.direct/blog/claude-code-hooks-complete-guide/): the hook events this mod builds on, and what the hook errors mean
+
 ## Contributing
 
 Issues and PRs welcome: [CONTRIBUTING.md](CONTRIBUTING.md) has the setup, the checks to run and how releases work. Report security problems privately: [SECURITY.md](SECURITY.md). What changed in each version: [CHANGELOG.md](CHANGELOG.md).
